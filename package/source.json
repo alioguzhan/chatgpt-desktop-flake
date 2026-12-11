@@ -1,16 +1,16 @@
 {
   "aarch64-linux": {
-    "version": "26.1204.51411",
+    "version": "26.1209.21055",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1204.51411_arm64.deb",
-      "hash": "sha256-yBz8YfumR52XR/LZQskQ+aAHcbHrcvYDS2Yc/AbHUwU="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.21055_arm64.deb",
+      "hash": "sha256-7mnZX75pUl67I//LFkz5xXKavX9uyMoJGX1s/dScVfg="
     }
   },
   "x86_64-linux": {
-    "version": "26.1204.51411",
+    "version": "26.1209.21055",
     "src": {
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1204.51411_amd64.deb",
-      "hash": "sha256-zf9IjMUo1N3PdDVtWoCd3ROejo2Lf0zOPjCaQ5xVOHE="
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.21055_amd64.deb",
+      "hash": "sha256-4r8lIpoMEdCgDuDPRr5Z0LGAgubAi2KwUWXyH6/v8BY="
     }
   }
 }
